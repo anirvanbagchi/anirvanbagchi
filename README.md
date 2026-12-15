@@ -33,17 +33,15 @@ I work on defensive security: monitoring and incident detection, vulnerability m
 
 ## 🛠️ Projects
 
-### 🔐 Secure Messaging Protocol · *Nov 2025*
+### 🔐 [Secure Messaging Protocol](https://github.com/anirvanbagchi/secure-messaging-protocol) · *Nov 2025*
 RSA encryption and Diffie–Hellman key exchange implemented from scratch, combined into a send/receive protocol with signatures and hash checks, so the recipient can verify who sent a message and that it arrived unaltered over an untrusted channel.
 
-`Python` `RSA` `Diffie–Hellman` · *Code coming soon*
-<!-- TODO: once pushed, replace "Code coming soon" with [View code](https://github.com/anirvanbagchi/secure-messaging-protocol) -->
+`Python` `RSA` `Diffie–Hellman` · [**View code →**](https://github.com/anirvanbagchi/secure-messaging-protocol)
 
-### 🗝️ Secure Password Manager · *Aug 2025*
+### 🗝️ [Secure Password Manager](https://github.com/anirvanbagchi/secure-password-manager) · *Aug 2025*
 A command-line password manager with master-password authentication, PBKDF2 key derivation with random salts, and an AES-encrypted vault using per-entry IVs. Supports add, view, search, update, and delete.
 
-`Python` `AES` `PBKDF2` · *Code coming soon*
-<!-- TODO: once pushed, replace "Code coming soon" with [View code](https://github.com/anirvanbagchi/secure-password-manager) -->
+`Python` `AES` `PBKDF2` · [**View code →**](https://github.com/anirvanbagchi/secure-password-manager)
 
 ---
 
